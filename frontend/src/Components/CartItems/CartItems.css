@@ -1,0 +1,106 @@
+.cartitems {
+  margin: 50px 10%;
+}
+
+.cartitem {
+  display: grid;
+  grid-template-columns: 100px 2fr 1fr 1fr 1fr auto;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.cartitem-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+}
+
+.cartitem-name {
+  font-weight: 500;
+}
+
+.cartitems-quantity-controls button {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+
+.cartitems-quantity-controls span {
+  margin: 0 5px;
+}
+
+.remove-btn {
+  width: 20px;
+  cursor: pointer;
+}
+
+.cartitems-total-section {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+  font-weight: bold;
+}
+
+.cartitems-down {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+  gap: 20px;
+}
+
+.cartitems-total {
+  flex: 1;
+  border: 1px solid #ddd;
+  padding: 20px;
+}
+
+.cartitems-total-item {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.cartitems-total-item h3 {
+  margin: 0;
+}
+
+.cartitems-total button {
+  margin-top: 20px;
+  padding: 10px;
+  width: 100%;
+  cursor: pointer;
+}
+
+.cartitems-promocode {
+  flex: 1;
+  border: 1px solid #ddd;
+  padding: 20px;
+}
+
+.cartitems-promobox {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.cartitems-promobox input {
+  flex: 1;
+  padding: 5px;
+}
+
+.cartitems-promobox button {
+  padding: 5px 15px;
+  cursor: pointer;
+}
+
+.empty-cart {
+  text-align: center;
+}
+
+.empty-cart button {
+  margin-top: 10px;
+  padding: 5px 15px;
+  cursor: pointer;
+}
